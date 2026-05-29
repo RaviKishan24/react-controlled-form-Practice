@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+form {
+  width: 750px;
+  background-color: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+form > label {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+form > label input {
+  flex: 1;
+}
+
+form > label {
+  min-width: 80px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #222;
+  font-size: 35px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.form-group label {
+  width: 100px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input {
+  flex: 1;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.3);
+}
+
+.gender-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gender-container p {
+  font-weight: bold;
+  color: #222;
+  font-size: 17px;
+}
+
+.gender-container label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.select-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.select-container select {
+  width: 250px;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.skills-container p {
+  font-size: 17px;
+  font-weight: bold;
+  color: #222;
+}
+
+.skills-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skills-options label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #7c3aed;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  form {
+    width: 100%;
+  }
+
+  .form-group,
+  .gender-container,
+  .skills-options,
+  .select-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-group label {
+    width: 100%;
+  }
+
+  .select-container select {
+    width: 100%;
+  }
+}
